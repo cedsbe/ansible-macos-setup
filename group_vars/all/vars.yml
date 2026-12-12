@@ -15,13 +15,18 @@ homebrew_formulae:
   - gh
   - git
   - git-crypt
+  - go
   - go-task
   - htop
   - jq
+  - mas
+  - mise
+  - node
+  - openjdk
+  - powershell
   - pre-commit
   - ripgrep
   - starship
-  - tldr
   - tree
   - wget
   - zsh-autosuggestions
@@ -30,7 +35,6 @@ homebrew_formulae:
 homebrew_casks:
   - 1password
   - claude
-  - claude-code
   - docker-desktop
   - evernote
   - font-fira-code-nerd-font
@@ -38,6 +42,7 @@ homebrew_casks:
   - google-drive
   - grammarly-desktop
   - headlamp
+  - microsoft-edge
   - monitorcontrol
   - mos
   - onedrive
@@ -46,11 +51,11 @@ homebrew_casks:
   - signal
   - slack
   - soundsource
-  - spotify
   - steam
   - the-unarchiver
-  - vivaldi
+  - transmission
   - visual-studio-code
+  - vlc
 
 
 # Mac App Store (requires `mas` formula)
