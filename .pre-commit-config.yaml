@@ -9,13 +9,13 @@ repos:
       - id: check-merge-conflict
 
   - repo: https://github.com/ansible/ansible-lint
-    rev: v26.4.0
+    rev: v26.11.1
     hooks:
       - id: ansible-lint
         files: \.(yml|yaml)$
         exclude: Taskfile\.yml
 
   - repo: https://github.com/streetsidesoftware/cspell-cli
-    rev: v10.0.1
+    rev: v10.7.0
     hooks:
       - id: cspell
