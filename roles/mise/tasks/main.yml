@@ -1,0 +1,12 @@
+- name: Ensure mise config directory exists
+  ansible.builtin.file:
+    path: "{{ user_home }}/.config/mise"
+    state: directory
+    mode: "0755"
+
+- name: Deploy mise configuration
+  ansible.builtin.copy:
+    src: config.toml
+    dest: "{{ user_home }}/.config/mise/config.toml"
+    mode: "0644"
+    backup: true

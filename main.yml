@@ -10,3 +10,4 @@
     - { role: macos_defaults, tags: ["macos_defaults", "defaults"] }
     - { role: dock, tags: ["dock"] }
     - { role: dotfiles, tags: ["dotfiles"] }
+    - { role: mise, tags: ["mise"] }
