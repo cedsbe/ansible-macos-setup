@@ -41,6 +41,27 @@
     create: true
     mode: "0644"
 
+- name: Ensure PowerShell config directory exists
+  ansible.builtin.file:
+    path: "{{ user_home }}/.config/powershell"
+    state: directory
+    mode: "0755"
+
+- name: Ensure starship init is in PowerShell config
+  ansible.builtin.lineinfile:
+    path: "{{ user_home }}/.config/powershell/Microsoft.PowerShell_profile.ps1"
+    line: "Invoke-Expression (&starship init powershell)"
+    create: true
+    mode: "0644"
+
+- name: Ensure Homebrew path is first in fish config
+  ansible.builtin.lineinfile:
+    path: "{{ user_home }}/.config/fish/config.fish"
+    line: "fish_add_path -g --prepend {{ shell_fish_path | dirname }}"
+    insertbefore: BOF # mise activates later in this file and must stay ahead
+    create: true
+    mode: "0644"
+
 - name: Ensure GitHub token is set in fish config
   ansible.builtin.lineinfile:
     path: "{{ user_home }}/.config/fish/conf.d/tokens.fish"
