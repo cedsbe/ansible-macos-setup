@@ -4,11 +4,19 @@ user_name: "{{ ansible_facts['user_id'] }}"
 user_home: "{{ ansible_facts['env']['HOME'] }}"
 
 # Homebrew
-homebrew_taps: []
+homebrew_taps:
+  - atlassian/homebrew-acli
+  - hashicorp/tap
+  - terraform-linters/tap
+  - goreleaser/tap
 
 homebrew_formulae:
+  - actionlint
   - ansible
+  - ansible-lint
+  - atlassian/acli/acli
   - bat
+  - delta
   - fd
   - fish
   - fzf
@@ -17,41 +25,53 @@ homebrew_formulae:
   - git-crypt
   - go
   - go-task
+  - golangci-lint
+  - hashicorp/tap/terraform
+  - hashicorp/tap/vault
   - htop
   - jq
+  - lazygit
   - mas
   - mise
   - node
   - openjdk
   - powershell
   - pre-commit
+  - revive
   - ripgrep
+  - shellcheck
   - starship
+  - tlrc
   - tree
+  - uv
   - wget
   - zsh-autosuggestions
   - zsh-syntax-highlighting
 
 homebrew_casks:
   - 1password
+  - azure-cli
   - claude
+  - copilot-cli
   - docker-desktop
+  - espanso
   - evernote
   - font-fira-code-nerd-font
   - ghostty
   - google-drive
+  - goreleaser
   - grammarly-desktop
   - headlamp
-  - microsoft-edge
+  - maccy
   - monitorcontrol
   - mos
+  - ngrok
   - onedrive
-  - raycast
   - rectangle
   - signal
   - slack
-  - soundsource
   - steam
+  - terraform-linters/tap/tflint
   - the-unarchiver
   - transmission
   - visual-studio-code
@@ -61,7 +81,6 @@ homebrew_casks:
 # Mac App Store (requires `mas` formula)
 mas_apps:
   1295203466: "Windows App"
-  1193539993: "Brother iPrint&Scan"
   310633997: "WhatsApp Messenger"
 
 mas_email: ""
@@ -85,7 +104,7 @@ dock_show_recents: false
 git_user_name: "Cedric GHIOT"
 git_user_email: "8707686+cedsbe@users.noreply.github.com"
 git_default_branch: "main"
-git_editor: "vim"
+git_editor: "code --wait"
 
 # SSH (managed by 1Password agent)
 
