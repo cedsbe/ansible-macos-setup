@@ -47,11 +47,12 @@ task bootstrap
 | `homebrew`       | homebrew        | Taps, formulae, and casks                  |
 | `mas`            | mas             | Mac App Store apps                         |
 | `git`            | git             | Global git configuration                   |
-| `ssh`            | ssh             | SSH key generation and config              |
+| `ssh`            | ssh             | SSH config (keys come from 1Password)      |
 | `shell`          | shell           | Default shell configuration                |
 | `macos_defaults` | macos_defaults  | macOS system preferences                   |
 | `dock`           | dock            | Dock layout and appearance                 |
 | `dotfiles`       | dotfiles        | Symlink dotfiles into place                |
+| `mise`           | mise            | mise tool version manager configuration    |
 
 ## Configuration
 
@@ -95,10 +96,11 @@ task vault:decrypt # Decrypt (careful — will be in plaintext)
 │   ├── homebrew/             # Homebrew taps, formulae, casks
 │   ├── mas/                  # Mac App Store apps
 │   ├── git/                  # Git global config
-│   ├── ssh/                  # SSH key + config
+│   ├── ssh/                  # SSH config
 │   ├── shell/                # Shell configuration
 │   ├── macos_defaults/       # macOS system preferences
 │   ├── dock/                 # Dock layout
-│   └── dotfiles/             # Dotfile symlinks
+│   ├── dotfiles/             # Dotfile symlinks
+│   └── mise/                 # mise configuration
 └── Taskfile.yml
 ```

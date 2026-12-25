@@ -1,0 +1,6 @@
+font-family = FiraCode Nerd Font Mono
+font-size = 14
+right-click-action = copy-or-paste
+scrollback-limit = 50_000_000
+
+keybind = shift+insert=paste_from_clipboard

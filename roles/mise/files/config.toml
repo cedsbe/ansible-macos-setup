@@ -1,2 +1,5 @@
 [bootstrap.mise_shell_activate]
 fish = "auto"
+
+[tools]
+cspell = "10.7.0"
